@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>lab ajax ati</title>
+
+	<!-- CSS BOOTSTRAP-->
+	<link rel="stylesheet" type="text/css" media= "screen" href="bootstrap-3.3.2-dist/css/bootstrap.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="bootstrap-3.3.2-dist/css/bootstrap-theme.min.css">
+
+
+</head>
+<body>
+	
+	<div class="container"> 
+		<div class="row">
+			<h1>Lista de Pasties</h1>
+			<p></p>
+			<div class="pastie"></div>
+			</div>
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="row">
+			<button class="btn btn-primary btn-md" id="verMas" value="2">Ver mas Pasties</button>
+			<hr>
+	</div>
+
+	<div class="container"> 
+		<div class="row">
+			<h1>Ver un Pastie</h1>
+
+			<input type="text" id="numeroPastie">
+			<button class="btn btn-primary btn-md" id="verPastie">Ver un Pastie</button>
+			<div class="pastie2"></div>
+			<hr>
+		</div>
+	</div>
+
+	<div class="container"> 
+		<div class="row">
+			<h1>Agregar un Pastie</h1>
+			
+			<form class="formPastie">
+				<p>Titulo: </p><input type="text" id="titulo">
+				<p>Due&ntilde;o: </p><input type="text" id="owner">
+				<p>Contenido: </p><input type="text" id="contenido">
+			</form>
+			<p></p>
+			<button class="btn btn-primary btn-md" id="addPastie">Agregar un Pastie</button>
+			<hr>
+		</div>
+	</div>
+
+
+	<div class="container"> 
+		<div class="row">
+			<h1>Actualizar un Pastie</h1>
+
+			<form class="formPastie">
+				<p>Ingresa el Pastie a actualizar</p><input type="text" id="numPastie">
+				<p>Titulo: </p><input type="text" id="tiup">
+				<p>Due&ntilde;o: </p><input type="text" id="owup">
+				<p>Contenido: </p><input type="text" id="contup">
+			</form>
+			<p></p>
+			<button class="btn btn-primary btn-md" id="updatePastie">Actualizar</button>
+			<hr>
+		</div>
+	</div>
+
+
+
+
+	<!-- jQuery -->
+    <script src="jquery-2.1.3.min.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="bootstrap-3.3.2-dist/js/bootstrap.min.js"></script>
+    <script src="bootstrap-3.3.2-dist/js/npm.js"></script>
+
+    <!-- Scripts customs -->
+    <script type="text/javascript" src="postlab.js"></script>
+	</body>
+</html>
